@@ -17,7 +17,7 @@
   {
     "date": "2026-12-01",
     "source": "phenomena",
-    "n_files": 166
+    "n_files": 187
   },
   {
     "date": "2026-12-02",
@@ -95,11 +95,6 @@
     "n_files": 436
   },
   {
-    "date": "2026-12-08",
-    "source": "now",
-    "n_files": 260
-  },
-  {
     "date": "2026-12-09",
     "source": "10min",
     "n_files": 474
@@ -116,6 +111,16 @@
   },
   {
     "date": "2026-12-10",
+    "source": "10min",
+    "n_files": 474
+  },
+  {
+    "date": "2026-12-10",
+    "source": "now",
+    "n_files": 910
+  },
+  {
+    "date": "2026-12-11",
     "source": "now",
     "n_files": 910
   }
