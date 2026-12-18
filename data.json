@@ -160,11 +160,6 @@
     "n_files": 436
   },
   {
-    "date": "2026-12-15",
-    "source": "now",
-    "n_files": 910
-  },
-  {
     "date": "2026-12-16",
     "source": "10min",
     "n_files": 474
@@ -181,6 +176,16 @@
   },
   {
     "date": "2026-12-17",
+    "source": "10min",
+    "n_files": 474
+  },
+  {
+    "date": "2026-12-17",
+    "source": "now",
+    "n_files": 910
+  },
+  {
+    "date": "2026-12-18",
     "source": "now",
     "n_files": 910
   }
