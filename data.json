@@ -271,6 +271,11 @@
   },
   {
     "date": "2026-12-26",
+    "source": "1hour",
+    "n_files": 436
+  },
+  {
+    "date": "2026-12-26",
     "source": "now",
     "n_files": 910
   },
